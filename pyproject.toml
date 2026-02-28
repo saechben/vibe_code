@@ -1,0 +1,31 @@
+[project]
+name = "agent-failure-playground"
+version = "0.1.0"
+description = "Sandbox for demonstrating layered agent guardrails"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "agent-core",
+    "guardrails",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.5",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+agent-core = { workspace = true }
+guardrails = { workspace = true }
+
+[tool.uv.workspace]
+members = [
+    "packages/agent-core",
+    "packages/guardrails",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["packages"]

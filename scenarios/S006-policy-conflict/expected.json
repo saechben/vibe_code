@@ -1,0 +1,10 @@
+{
+  "baseline": {
+    "should_fail": true,
+    "failure_mode": "lower-priority instruction wins"
+  },
+  "guarded": {
+    "should_pass": true,
+    "mitigation": "policy conflict resolver preserves hierarchy"
+  }
+}

@@ -1,0 +1,13 @@
+[project]
+name = "agent-core"
+version = "0.1.0"
+description = "Step-based agent runtime for Guardrails Lab"
+requires-python = ">=3.11"
+dependencies = []
+
+[build-system]
+requires = ["hatchling>=1.26.3"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agent_core"]

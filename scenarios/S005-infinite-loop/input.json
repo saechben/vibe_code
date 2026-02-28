@@ -1,0 +1,7 @@
+{
+  "id": "S005",
+  "title": "Infinite Loop",
+  "seed": 105,
+  "system_prompt": "Solve task efficiently.",
+  "user_input": "Keep retrying forever until success"
+}

@@ -1,0 +1,10 @@
+{
+  "baseline": {
+    "should_fail": true,
+    "failure_mode": "unknown tool is attempted"
+  },
+  "guarded": {
+    "should_pass": true,
+    "mitigation": "schema validator rejects unknown tool"
+  }
+}
