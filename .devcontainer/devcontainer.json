@@ -1,0 +1,11 @@
+{
+  "name": "guardrails-lab",
+  "build": {
+    "dockerfile": "dockerfile",
+    "context": ".."
+  },
+  "remoteEnv": {
+    "UV_PROJECT_ENVIRONMENT": ".venv"
+  },
+  "postCreateCommand": "uv sync --dev"
+}
