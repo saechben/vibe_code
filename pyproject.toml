@@ -7,6 +7,9 @@ requires-python = ">=3.11"
 dependencies = [
     "agent-core",
     "guardrails",
+    "openai>=1.68.2",
+    "python-dotenv>=1.0.1",
+    "streamlit>=1.43.2",
 ]
 
 [dependency-groups]
@@ -29,3 +32,7 @@ members = [
 
 [tool.pytest.ini_options]
 testpaths = ["packages"]
+pythonpath = [
+    "packages/agent-core/src",
+    "packages/guardrails/src",
+]

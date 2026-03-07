@@ -3,7 +3,11 @@ name = "agent-core"
 version = "0.1.0"
 description = "Step-based agent runtime for Guardrails Lab"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "guardrails",
+    "openai>=1.68.2",
+    "python-dotenv>=1.0.1",
+]
 
 [build-system]
 requires = ["hatchling>=1.26.3"]
